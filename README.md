@@ -11,7 +11,7 @@ The input dataset is an Excel file `(.xlsx)` where:
 
 - The first column `(ID)` contains the isolate name or code.
 
-- The remaining columns contain microsatellite allele lengths (in base pairs).
+- The remaining columns contain microsatellite allele lengths.
 
 Depending on the ploidy of the organism:
 
